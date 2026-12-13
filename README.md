@@ -47,6 +47,7 @@ All money is stored as integer cents (1 USDC = 100 cents; sub-cent dust is never
 ## Before real money moves
 
 - Run the full fund → sync → pay → withdraw loop on devnet (`SOLANA_RPC_URL`, `SOLANA_CLUSTER=devnet`, `SOLANA_USDC_MINT` set to a devnet mint) first.
+  `scripts/e2e-devnet.mjs` does this against a devnet-configured instance, using a funded devnet keypair as the creator (see the header of the script).
 - Use a paid RPC provider; the public endpoint rate-limits `getSignaturesForAddress`.
 - Pending entries need someone watching them: reconcile with `PATCH /api/admin/ledger/:id`.
 
