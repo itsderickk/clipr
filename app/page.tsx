@@ -22,10 +22,10 @@ type Activity = { kind: 'payout' | 'deposit' | 'campaign' | 'clip'; amount: numb
 
 /* Shown in the ticker only until real campaigns exist. */
 const EXAMPLES: Pick<Campaign, 'id' | 'title' | 'platforms' | 'ratePerThousand' | 'budgetCents' | 'spentCents'>[] = [
-  { id: 'ex1', title: 'Clippa — TikTok launch clips', platforms: ['tiktok'], ratePerThousand: 100, budgetCents: 125000, spentCents: 0 },
-  { id: 'ex2', title: 'Clippa — YouTube Shorts explainers', platforms: ['youtube'], ratePerThousand: 150, budgetCents: 125000, spentCents: 0 },
-  { id: 'ex3', title: 'Clippa — Instagram Reels', platforms: ['instagram'], ratePerThousand: 80, budgetCents: 125000, spentCents: 0 },
-  { id: 'ex4', title: 'Clippa — Posts on X', platforms: ['x'], ratePerThousand: 120, budgetCents: 125000, spentCents: 0 },
+  { id: 'ex1', title: 'Clippa TikTok launch clips', platforms: ['tiktok'], ratePerThousand: 100, budgetCents: 125000, spentCents: 0 },
+  { id: 'ex2', title: 'Clippa YouTube Shorts explainers', platforms: ['youtube'], ratePerThousand: 150, budgetCents: 125000, spentCents: 0 },
+  { id: 'ex3', title: 'Clippa Instagram Reels', platforms: ['instagram'], ratePerThousand: 80, budgetCents: 125000, spentCents: 0 },
+  { id: 'ex4', title: 'Clippa posts on X', platforms: ['x'], ratePerThousand: 120, budgetCents: 125000, spentCents: 0 },
 ];
 /* $5,000 across the four Clippa campaigns; shown as the live budget until real stats exist. */
 const EXAMPLE_BUDGET_CENTS = EXAMPLES.reduce((t, c) => t + c.budgetCents - c.spentCents, 0);
