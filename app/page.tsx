@@ -359,9 +359,9 @@ export default function Landing() {
               transition={{ duration: 0.7, ease: EASE }}
               className="font-display text-[2.75rem] font-extrabold leading-[1.02] tracking-tighter text-ink-50 sm:text-7xl"
             >
-              Pay clippers for
+              The open marketplace
               <span className="block bg-gradient-to-r from-ink-50 via-brand-300 to-ink-500 bg-[length:200%_auto] bg-clip-text text-transparent animate-sheen">
-                every view.
+                for creators and clippers.
               </span>
             </motion.h1>
 
@@ -369,10 +369,9 @@ export default function Landing() {
               initial={{ opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.1, ease: EASE }}
-              className="mx-auto mt-6 max-w-lg text-[17px] leading-relaxed text-ink-400 lg:mx-0"
+              className="mx-auto mt-6 max-w-xl text-balance text-[17px] leading-relaxed text-ink-400 lg:mx-0"
             >
-              Creators fund a campaign and set a rate per 1,000 views. Clippers post, views get verified, and the money
-              moves on its own.
+              Creators post campaigns. Clippers pick them up. Views get paid.
             </motion.p>
 
             <motion.div
