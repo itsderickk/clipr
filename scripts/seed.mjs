@@ -16,7 +16,7 @@ const pool = new pg.Pool({ connectionString: process.env.DATABASE_URL });
 // Money is integer cents; rate is cents per 1,000 views. Four campaigns × $1,250 = $5,000 live budget.
 const CAMPAIGNS = [
   {
-    title: 'Clippa — TikTok launch clips',
+    title: 'Clippa TikTok launch clips',
     description:
       'Make short TikToks about Clippa: creators fund a campaign, clippers post, and every verified 1,000 views pays out. Show the dashboard or a payout moment in the first 3 seconds.',
     source: 'https://github.com/itsderickk/clipr',
@@ -28,7 +28,7 @@ const CAMPAIGNS = [
     reqs: 'Vertical 9:16 · captions on · tag @clippa',
   },
   {
-    title: 'Clippa — YouTube Shorts explainers',
+    title: 'Clippa YouTube Shorts explainers',
     description:
       'Explain Clippa in under 60 seconds on YouTube Shorts: how campaigns are funded, how views are verified, and how clippers get paid in USDC.',
     source: 'https://github.com/itsderickk/clipr',
@@ -40,7 +40,7 @@ const CAMPAIGNS = [
     reqs: 'Vertical 9:16 · under 60s · link clippa in the description',
   },
   {
-    title: 'Clippa — Instagram Reels',
+    title: 'Clippa Instagram Reels',
     description:
       'Reels about clipping for Clippa campaigns: a day of clipping, first payout, or picking a campaign. Keep it fast and caption every line.',
     source: 'https://github.com/itsderickk/clipr',
@@ -52,7 +52,7 @@ const CAMPAIGNS = [
     reqs: 'Vertical 9:16 · captions on · tag @clippa',
   },
   {
-    title: 'Clippa — Posts on X',
+    title: 'Clippa posts on X',
     description:
       'Post clips or short videos on X that show what Clippa is and why clippers use it. Threads with an attached clip count if the clip is yours.',
     source: 'https://github.com/itsderickk/clipr',
