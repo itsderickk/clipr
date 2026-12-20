@@ -4,7 +4,7 @@ export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 
 /** Coin charted on /token. Defaults to SOL (the settlement currency) until
- *  $CLIPR is listed — then set TOKEN_COINGECKO_ID to the listing's id. */
+ *  $CLIPPA is listed — then set TOKEN_COINGECKO_ID to the listing's id. */
 const COIN_ID = () => process.env.TOKEN_COINGECKO_ID || 'solana';
 
 const cache = new Map<string, { at: number; body: any }>();

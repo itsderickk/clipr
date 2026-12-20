@@ -18,7 +18,7 @@ const COLUMNS = [
     title: 'Protocol',
     links: [
       { href: '/#how', label: 'How it works' },
-      { href: '/token', label: '$CLIPR' },
+      { href: '/token', label: '$CLIPPA' },
       { href: '/docs', label: 'Docs' },
     ],
   },
