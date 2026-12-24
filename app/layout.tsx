@@ -22,6 +22,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
       </head>
       <body className="min-h-screen">
+        <div aria-hidden className="bg-frost" />
         <Providers>
           <Nav />
           <div className="pb-[53px] lg:pb-0 lg:pl-[88px] xl:pl-[275px]">
