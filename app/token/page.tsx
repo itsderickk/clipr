@@ -5,8 +5,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { api } from '@/lib/api';
 import { fmtNum } from '@/lib/format';
 import { EASE, Reveal, Stagger, StaggerItem } from '@/components/motion';
-import { Card, CopyChip, Input, Label, Micro, Skeleton } from '@/components/ui';
-import { CLIPPA_MINT, dexscreenerTokenUrl, solscanTokenUrl } from '@/lib/token';
+import { Card, Input, Label, Micro, Skeleton } from '@/components/ui';
 
 const RANGES = [7, 30, 90, 365] as const;
 
@@ -268,23 +267,9 @@ export default function TokenPage() {
         </p>
         <div className="mt-5 flex flex-wrap items-center gap-3">
           <Micro>Contract</Micro>
-          <CopyChip value={CLIPPA_MINT} />
-          <a
-            href={solscanTokenUrl(CLIPPA_MINT)}
-            target="_blank"
-            rel="noreferrer"
-            className="text-xs font-medium text-ink-400 transition hover:text-ink-50"
-          >
-            Solscan ↗
-          </a>
-          <a
-            href={dexscreenerTokenUrl(CLIPPA_MINT)}
-            target="_blank"
-            rel="noreferrer"
-            className="text-xs font-medium text-ink-400 transition hover:text-ink-50"
-          >
-            Dexscreener ↗
-          </a>
+          <span className="inline-flex items-center rounded-full border border-ink-700 bg-ink-900 px-3 py-1 text-xs font-medium text-ink-300">
+            Coming soon
+          </span>
         </div>
       </Reveal>
 
