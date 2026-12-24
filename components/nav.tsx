@@ -31,7 +31,7 @@ const links: NavLink[] = [
   { href: '/campaigns', label: 'Campaigns', icon: Scissors, mobile: true },
   { href: '/#how', label: 'Protocol', icon: Workflow },
   { href: '/dashboard', label: 'Dashboard', icon: LayoutGrid, mobile: true },
-  { href: '/token', label: '$CLIPR', icon: Coins, mobile: true },
+  { href: '/token', label: '$CLIPPA', icon: Coins, mobile: true },
   { href: '/docs', label: 'Docs', icon: BookOpen, mobile: true },
 ];
 

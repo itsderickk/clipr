@@ -276,7 +276,7 @@ export default function DocsPage() {
               />
               <SplitBar
                 segments={[
-                  { label: '$CLIPR buybacks · 60%', pct: 60, bar: 'bg-ink-50', text: 'text-ink-50' },
+                  { label: '$CLIPPA buybacks · 60%', pct: 60, bar: 'bg-ink-50', text: 'text-ink-50' },
                   { label: 'Clippa campaigns · 30%', pct: 30, bar: 'bg-ink-400', text: 'text-ink-300' },
                   { label: 'Operations · 10%', pct: 10, bar: 'bg-ink-50', text: 'text-ink-200' },
                 ]}
@@ -285,7 +285,7 @@ export default function DocsPage() {
             <P>
               The second split is the token engine, and it runs three ways.{' '}
               <span className="text-ink-50">
-                60% of protocol profits buy $CLIPR back on the open market
+                60% of protocol profits buy $CLIPPA back on the open market
               </span>{' '}
               — straight back into the chart.{' '}
               <span className="text-ink-50">
@@ -295,11 +295,11 @@ export default function DocsPage() {
               its own biggest creator. The remaining 10% covers operations. Put together, for
               every{' '}
               <span className="text-ink-50">$1.00</span> that settles, $0.10 flows to the protocol:
-              up to $0.06 returns as $CLIPR buy pressure and $0.03 is recycled into fresh campaigns — fee volume literally funds the
+              up to $0.06 returns as $CLIPPA buy pressure and $0.03 is recycled into fresh campaigns — fee volume literally funds the
               next round of clipper payouts.
             </P>
             <p className="mt-6 rounded-xl border border-ink-800 bg-ink-900/50 px-5 py-4 font-mono text-[11px] leading-relaxed text-ink-400">
-              Status: $CLIPR is pre-listing — until it trades, protocol fees accrue to the
+              Status: $CLIPPA is pre-listing — until it trades, protocol fees accrue to the
               treasury and the token page charts SOL. Fee routing activates in a later release;
               the current build settles 100% of payouts to clippers.
             </p>

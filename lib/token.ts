@@ -1,6 +1,6 @@
-/** The $CLIPR token — official contract (mint) address on Solana mainnet. */
-export const CLIPR_MINT = '41G6CueAmnjs6hYWRsgCtQmnXRjnwYJK7kkfpkjKCL1P';
+/** The $CLIPPA token. The contract (mint) address is not published yet: the
+ *  /token page shows "Coming soon" until it is. */
 
-/** Mainnet explorer links for the token itself. */
+/** Mainnet explorer links for the token, for when the mint is published. */
 export const solscanTokenUrl = (mint: string) => `https://solscan.io/token/${mint}`;
 export const dexscreenerTokenUrl = (mint: string) => `https://dexscreener.com/solana/${mint}`;

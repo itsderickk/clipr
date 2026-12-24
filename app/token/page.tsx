@@ -5,8 +5,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { api } from '@/lib/api';
 import { fmtNum } from '@/lib/format';
 import { EASE, Reveal, Stagger, StaggerItem } from '@/components/motion';
-import { Card, CopyChip, Input, Label, Micro, Skeleton } from '@/components/ui';
-import { CLIPR_MINT, dexscreenerTokenUrl, solscanTokenUrl } from '@/lib/token';
+import { Card, Input, Label, Micro, Skeleton } from '@/components/ui';
 
 const RANGES = [7, 30, 90, 365] as const;
 
@@ -65,11 +64,11 @@ function PriceChart() {
         <div>
           <div className="flex flex-wrap items-center gap-2.5">
             <span className="font-display text-lg font-semibold text-ink-50">
-              {pendingSol ? 'SOL' : '$CLIPR'}
+              {pendingSol ? 'SOL' : '$CLIPPA'}
             </span>
             {pendingSol && (
               <span className="rounded-full border border-ink-700 px-2 py-0.5 text-xs font-medium text-ink-400">
-                $CLIPR listing pending · charting SOL
+                $CLIPPA listing pending · charting SOL
               </span>
             )}
           </div>
@@ -258,7 +257,7 @@ export default function TokenPage() {
         <div className="flex items-center gap-4">
           <img src="/logo.png" alt="" className="h-12 w-12 rounded-xl border border-ink-700" />
           <h1 className="font-display text-4xl font-bold tracking-tight text-ink-50 sm:text-5xl">
-            $CLIPR
+            $CLIPPA
           </h1>
         </div>
         <p className="mt-4 max-w-xl text-base leading-relaxed text-ink-300">
@@ -268,23 +267,9 @@ export default function TokenPage() {
         </p>
         <div className="mt-5 flex flex-wrap items-center gap-3">
           <Micro>Contract</Micro>
-          <CopyChip value={CLIPR_MINT} />
-          <a
-            href={solscanTokenUrl(CLIPR_MINT)}
-            target="_blank"
-            rel="noreferrer"
-            className="text-xs font-medium text-ink-400 transition hover:text-ink-50"
-          >
-            Solscan ↗
-          </a>
-          <a
-            href={dexscreenerTokenUrl(CLIPR_MINT)}
-            target="_blank"
-            rel="noreferrer"
-            className="text-xs font-medium text-ink-400 transition hover:text-ink-50"
-          >
-            Dexscreener ↗
-          </a>
+          <span className="inline-flex items-center rounded-full border border-ink-700 bg-ink-900 px-3 py-1 text-xs font-medium text-ink-300">
+            Coming soon
+          </span>
         </div>
       </Reveal>
 
@@ -335,7 +320,7 @@ export default function TokenPage() {
             },
             {
               title: 'Profits split 60 / 30 / 10',
-              body: '60% of protocol profits buy $CLIPR back on the open market — straight into the chart. 30% funds Clippa-run campaigns on this very marketplace, paying clippers from protocol-owned budgets. 10% covers operations.',
+              body: '60% of protocol profits buy $CLIPPA back on the open market — straight into the chart. 30% funds Clippa-run campaigns on this very marketplace, paying clippers from protocol-owned budgets. 10% covers operations.',
             },
           ].map((c) => (
             <StaggerItem key={c.title}>
@@ -353,7 +338,7 @@ export default function TokenPage() {
 
         <Reveal delay={0.05} className="mt-10">
           <p className="rounded-xl border border-ink-800 bg-ink-900/50 px-5 py-4 font-mono text-[11px] leading-relaxed text-ink-400">
-            $CLIPR is pre-listing. Until it trades, this page charts SOL. Fee routing is not live
+            $CLIPPA is pre-listing. Until it trades, this page charts SOL. Fee routing is not live
             yet: the current build settles 100% of payouts to clippers.
           </p>
         </Reveal>
